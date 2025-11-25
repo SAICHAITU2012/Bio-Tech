@@ -1,0 +1,206 @@
+[
+  {
+    "case": 1,
+    "payload": {
+      "symptoms": [
+        "fever",
+        "cough"
+      ]
+    },
+    "status_code": 200,
+    "response": {
+      "results": [
+        {
+          "disease": "common_cold",
+          "final_confidence": 99.9,
+          "prolog_confidence": 0,
+          "ml_probability": 75
+        },
+        {
+          "disease": "general_illness",
+          "final_confidence": 70.0,
+          "prolog_confidence": 50,
+          "ml_probability": 0
+        }
+      ],
+      "recommendations": [
+        "Rest and hydration",
+        "Warm salt water gargle",
+        "Steam inhalation",
+        "Vitamin C and Zinc supplements"
+      ],
+      "health_tips": [
+        "Apply cool compresses and stay hydrated with water and electrolyte drinks",
+        "Try honey and warm water, avoid smoking and irritants",
+        "Stay hydrated with at least 8 glasses of water daily",
+        "Avoid heavy physical activities until symptoms improve",
+        "Wash hands frequently to prevent infection spread"
+      ],
+      "emergency_percentage": 20,
+      "doctor_recommendation": {
+        "specialist": "General Physician",
+        "reason": "Recommended specialist for common cold"
+      },
+      "symptoms_analyzed": [
+        "fever",
+        "cough"
+      ],
+      "analysis_id": "DX20251125064645",
+      "timestamp": "2025-11-25T06:46:45.552864",
+      "age": null,
+      "gender": null
+    }
+  },
+  {
+    "case": 2,
+    "payload": {
+      "symptoms": [
+        "headache",
+        "nausea"
+      ]
+    },
+    "status_code": 200,
+    "response": {
+      "results": [
+        {
+          "disease": "migraine",
+          "final_confidence": 99.9,
+          "prolog_confidence": 70,
+          "ml_probability": 72
+        }
+      ],
+      "recommendations": [
+        "Rest in a quiet, dark room",
+        "Apply cold or warm compresses",
+        "Stay hydrated",
+        "Avoid known triggers (foods, lights)"
+      ],
+      "health_tips": [
+        "Rest in a quiet, dark room and apply cold compress to forehead",
+        "Eat bland foods like crackers and rice, avoid strong odors",
+        "Keep a headache diary to identify your personal triggers",
+        "Incorporate vitamin C rich foods like citrus fruits",
+        "Eat plenty of leafy green vegetables and fresh fruits daily",
+        "Reduce processed foods and limit sugar intake"
+      ],
+      "emergency_percentage": 20,
+      "doctor_recommendation": {
+        "specialist": "Neurologist",
+        "reason": "Recommended specialist for migraine"
+      },
+      "symptoms_analyzed": [
+        "headache",
+        "nausea"
+      ],
+      "analysis_id": "DX20251125064645",
+      "timestamp": "2025-11-25T06:46:45.594263",
+      "age": null,
+      "gender": null
+    }
+  },
+  {
+    "case": 3,
+    "payload": {
+      "symptoms": [
+        "shortness of breath",
+        "chest pain"
+      ]
+    },
+    "status_code": 200,
+    "response": {
+      "results": [
+        {
+          "disease": "allergies",
+          "final_confidence": 96.5,
+          "prolog_confidence": 0,
+          "ml_probability": 50
+        },
+        {
+          "disease": "general_illness",
+          "final_confidence": 70.0,
+          "prolog_confidence": 50,
+          "ml_probability": 0
+        }
+      ],
+      "recommendations": [
+        "Consult with a healthcare professional for specific advice",
+        "Monitor symptoms closely and record any changes",
+        "Rest and maintain adequate hydration",
+        "Avoid strenuous activity until fully recovered"
+      ],
+      "health_tips": [
+        "Avoid heavy physical activities until symptoms improve",
+        "Eat plenty of leafy green vegetables and fresh fruits daily",
+        "Incorporate vitamin C rich foods like citrus fruits"
+      ],
+      "emergency_percentage": 20,
+      "doctor_recommendation": {
+        "specialist": "General Physician",
+        "reason": "Based on your primary symptoms pattern"
+      },
+      "symptoms_analyzed": [
+        "shortness of breath",
+        "chest pain"
+      ],
+      "analysis_id": "DX20251125064645",
+      "timestamp": "2025-11-25T06:46:45.627593",
+      "age": null,
+      "gender": null
+    }
+  },
+  {
+    "case": 4,
+    "payload": {
+      "symptoms": [
+        "fever",
+        "rash",
+        "joint pain"
+      ]
+    },
+    "status_code": 200,
+    "response": {
+      "results": [
+        {
+          "disease": "chicken_pox",
+          "final_confidence": 99.9,
+          "prolog_confidence": 78,
+          "ml_probability": 80
+        }
+      ],
+      "recommendations": [
+        "Do not scratch blisters",
+        "Take oatmeal baths for itching",
+        "Isolate to prevent spreading",
+        "Stay hydrated and rest"
+      ],
+      "health_tips": [
+        "Apply cool compresses and stay hydrated with water and electrolyte drinks",
+        "Avoid scratching, keep area clean and dry",
+        "Avoid heavy physical activities until symptoms improve",
+        "Get fresh air and moderate sunlight exposure daily",
+        "Wash hands frequently to prevent infection spread"
+      ],
+      "emergency_percentage": 25,
+      "doctor_recommendation": {
+        "specialist": "General Physician / Pediatrician",
+        "reason": "Recommended specialist for chicken pox"
+      },
+      "symptoms_analyzed": [
+        "fever",
+        "rash",
+        "joint pain"
+      ],
+      "analysis_id": "DX20251125064645",
+      "timestamp": "2025-11-25T06:46:45.660492",
+      "age": null,
+      "gender": null
+    }
+  },
+  {
+    "case": 5,
+    "payload": {
+      "symptoms": []
+    },
+    "error": "400 Client Error: Bad Request for url: http://127.0.0.1:8002/api/diagnose"
+  }
+]
