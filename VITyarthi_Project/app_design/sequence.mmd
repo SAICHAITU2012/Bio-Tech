@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant U as User
+    participant FE as Frontend
+    participant BE as Backend
+    participant AI as AI Engine
+    participant DB as Database
+
+    U->>FE: Select symptoms + age/gender
+    FE->>BE: POST /api/diagnose {symptoms, age, gender}
+    BE->>AI: analyze_symptoms()
+    AI-->>BE: results (predictions, tips, emergency)
+    BE->>DB: log_analysis()
+    BE-->>FE: 200 OK {results, recommendations}
+    FE-->>U: render results
